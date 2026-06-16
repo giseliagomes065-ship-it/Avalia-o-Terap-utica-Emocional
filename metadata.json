@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Evolução Terapêutica",
+  "description": "Uma plataforma intuitiva para acompanhamento da evolução emocional e progresso terapêutico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
